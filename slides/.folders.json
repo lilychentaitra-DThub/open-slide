@@ -1,4 +1,15 @@
 {
-  "folders": [],
-  "assignments": {}
+  "folders": [
+    {
+      "id": "f-950c7fdc",
+      "name": "企業進出口數據看板",
+      "icon": {
+        "type": "color",
+        "value": "#c0392b"
+      }
+    }
+  ],
+  "assignments": {
+    "trade-data-dashboard": "f-950c7fdc"
+  }
 }
